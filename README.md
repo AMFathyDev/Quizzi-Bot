@@ -34,7 +34,7 @@ The app is built using **Flutter** with **Firebase** as the backend and **Gemini
 
 ## 📸 Demo Preview
 
-![image alt](https://github.com/AMFathyDev/Quizzi-Bot/blob/main/Quizzi%20Bot%20(1).png)
+![image alt](https://github.com/AMFathyDev/Quizzi-Bot/blob/main/Quizzi%20Bot.png)
 
 ## 🎥 Demo Video
 
